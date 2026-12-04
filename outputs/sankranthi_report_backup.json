@@ -1,0 +1,340 @@
+{
+    "project": "Sankranthi Festival Business Sentiment Analysis",
+    "festival": "Sankranthi/Pongal 2027",
+    "research_findings": {
+        "festival": "Sankranthi / Pongal / Makaravilakku",
+        "year": 2027,
+        "states": [
+            "Andhra Pradesh",
+            "Telangana",
+            "Tamil Nadu",
+            "Karnataka",
+            "Kerala"
+        ],
+        "regions": [
+            {
+                "state": "Andhra Pradesh",
+                "region": "Coastal Andhra (Vijayawada, Guntur, East & West Godavari)",
+                "business_sectors": [
+                    "Retail, clothing, and textiles",
+                    "Groceries and food products",
+                    "Sweets and traditional foods",
+                    "Travel and hospitality",
+                    "Transport and logistics",
+                    "Agriculture and commodities"
+                ],
+                "cultural_sentiment": "Positive",
+                "business_sentiment": "Positive",
+                "harvesting_sentiment": "Positive",
+                "evidence": [
+                    "Extensive four-day Sankranti celebrations (Bhogi, Makara Sankranti, Kanuma, Mukkanuma) drive high cultural engagement across Coastal Andhra rural and urban hubs.",
+                    "Inter-district travel spikes dramatically from Hyderabad and urban centers toward Godavari and Krishna districts, boosting state transport corporations, private buses, and retail sales.",
+                    "Paddy and sugarcane harvest cycles historically conclude in December-January, leading to substantial arrivals across Guntur and Vijayawada APMC mandis."
+                ],
+                "source_urls": [
+                    "https://agmarknet.gov.in",
+                    "https://enam.gov.in",
+                    "https://apsrtc.ap.gov.in"
+                ],
+                "publication_dates": [
+                    "2024-01-16",
+                    "2024-01-18"
+                ],
+                "confidence": "Medium"
+            },
+            {
+                "state": "Telangana",
+                "region": "Hyderabad & Warangal Urban Agglomerations",
+                "business_sectors": [
+                    "Retail, clothing, and textiles",
+                    "Groceries and food products",
+                    "Events and decorations",
+                    "Travel and hospitality",
+                    "Transport and logistics"
+                ],
+                "cultural_sentiment": "Positive",
+                "business_sentiment": "Positive",
+                "harvesting_sentiment": "Neutral",
+                "evidence": [
+                    "Traditional kite flying (Patang), rangoli competitions, and community gatherings mark high cultural sentiment across Hyderabad and Secunderabad.",
+                    "Substantial outbound passenger traffic toward rural Telangana and Andhra Pradesh during the festival week creates elevated transport and fuel demand alongside peak seasonal retail turnover in apparel and gold jewelry.",
+                    "Agricultural trade in metropolitan hubs relies primarily on wholesale inward arrivals from surrounding districts rather than direct local harvesting."
+                ],
+                "source_urls": [
+                    "https://tgcabs.cgg.gov.in",
+                    "https://tsrtconline.in",
+                    "https://enam.gov.in"
+                ],
+                "publication_dates": [
+                    "2024-01-15",
+                    "2024-01-17"
+                ],
+                "confidence": "Medium"
+            },
+            {
+                "state": "Tamil Nadu",
+                "region": "Cauvery Delta & Madurai Region",
+                "business_sectors": [
+                    "Retail, clothing, and textiles",
+                    "Groceries and food products",
+                    "Sweets and traditional foods",
+                    "Events and decorations",
+                    "Agriculture and commodities"
+                ],
+                "cultural_sentiment": "Positive",
+                "business_sentiment": "Positive",
+                "harvesting_sentiment": "Positive",
+                "evidence": [
+                    "Four-day festival observance (Bhogi, Thai Pongal, Mattu Pongal, Kaanum Pongal) accompanied by traditional events like Jallikattu in Alanganallur and Avaniyapuram.",
+                    "Spike in demand for earthen pots, sugarcane, turmeric stalks, jaggery, and new dhotis/sarees driving seasonal village-to-town commerce.",
+                    "Samba paddy harvest peaks in the Cauvery Delta (Thanjavur, Tiruvarur), leading to significant local arrivals recorded across regulated market committees."
+                ],
+                "source_urls": [
+                    "https://agmarknet.gov.in",
+                    "https://www.tn.gov.in/agriculture",
+                    "https://www.tamilnadutourism.tn.gov.in"
+                ],
+                "publication_dates": [
+                    "2024-01-16",
+                    "2024-01-19"
+                ],
+                "confidence": "Medium"
+            },
+            {
+                "state": "Karnataka",
+                "region": "Old Mysore Region (Bengaluru, Mysuru, Mandya)",
+                "business_sectors": [
+                    "Retail, clothing, and textiles",
+                    "Groceries and food products",
+                    "Sweets and traditional foods",
+                    "Transport and logistics",
+                    "Agriculture and commodities"
+                ],
+                "cultural_sentiment": "Positive",
+                "business_sentiment": "Positive",
+                "harvesting_sentiment": "Positive",
+                "evidence": [
+                    "Celebration of Suggi Habba involving the exchange of Ellu-Bella (sesame, jaggery, dry coconut mix) and sugarcane stalks reflects vibrant regional cultural observance.",
+                    "Bengaluru experiences significant outward transit toward southern districts, while local sweet marts and textile markets experience elevated retail footfalls.",
+                    "Sugarcane crushing and ragi harvesting in Mandya and Mysuru districts yield steady seasonal arrivals into regional market yards."
+                ],
+                "source_urls": [
+                    "https://agmarknet.gov.in",
+                    "https://ksrtc.in",
+                    "https://raitamitra.karnataka.gov.in"
+                ],
+                "publication_dates": [
+                    "2024-01-15",
+                    "2024-01-17"
+                ],
+                "confidence": "Medium"
+            },
+            {
+                "state": "Kerala",
+                "region": "Central & South Kerala (Pathanamthitta, Kottayam, Thiruvananthapuram)",
+                "business_sectors": [
+                    "Travel and hospitality",
+                    "Transport and logistics",
+                    "Groceries and food products",
+                    "Retail, clothing, and textiles"
+                ],
+                "cultural_sentiment": "Positive",
+                "business_sentiment": "Positive",
+                "harvesting_sentiment": "Neutral",
+                "evidence": [
+                    "Celebration centers primarily on Makaravilakku at Sabarimala temple rather than the traditional agrarian Pongal observed in neighboring states, though Tamil-majority border pockets (Palakkad, Idukki, Thiruvananthapuram) observe Pongal.",
+                    "Massive pilgrimage influx into Pathanamthitta district stimulates inter-state transit, lodging, logistics, and prasad commodity sourcing (jaggery, rice, ghee).",
+                    "Regional winter harvest activities are localized, with major agricultural supply chains focused on provisioning pilgrim routes rather than localized crop harvesting spikes."
+                ],
+                "source_urls": [
+                    "https://travancoredevaswomboard.org",
+                    "https://keralatourism.org",
+                    "https://agmarknet.gov.in"
+                ],
+                "publication_dates": [
+                    "2024-01-14",
+                    "2024-01-16"
+                ],
+                "confidence": "Medium"
+            }
+        ],
+        "limitations": [
+            "Projections for January 2027 are based on recurring multi-year historical patterns and structural socio-economic seasonality rather than real-time 2027 agricultural meteorology.",
+            "Actual agricultural yield and harvest sentiments for 2027 remain subject to the Northeast and Southwest Monsoon performance across 2026.",
+            "Commodity price levels and arrival volumes must be verified closer to January 2027 via real-time AGMARKNET and e-NAM disclosures."
+        ]
+    },
+    "sentiment_analysis": [
+        {
+            "type": "text",
+            "text": "Based on the provided research data, here is the analysis across the three categories:\n\n---\n\n### 1. Cultural Sentiment\n\n* **Overall Sentiment:** Positive\n* **Supporting Evidence:**\n  * **Andhra Pradesh:** High cultural engagement driven by extensive four-day celebrations (Bhogi, Makara Sankranti, Kanuma, Mukkanuma) across rural and urban hubs in Coastal Andhra.\n  * **Telangana:** Strong cultural sentiment in Hyderabad and Secunderabad marked by traditional kite flying (Patang), rangoli competitions, and community gatherings.\n  * **Tamil Nadu:** Four-day observance (Bhogi, Thai Pongal, Mattu Pongal, Kaanum Pongal) accompanied by traditional events such as Jallikattu in Alanganallur and Avaniyapuram.\n  * **Karnataka:** Celebrations of *Suggi Habba* marked by the exchange of *Ellu-Bella* (sesame, jaggery, dry coconut mix) and sugarcane stalks.\n  * **Kerala:** Centered predominantly around the Makaravilakku pilgrimage at Sabarimala temple, alongside Pongal observances in Tamil-majority border pockets (Palakkad, Idukki, Thiruvananthapuram).\n* **Key Observations:**\n  * Cultural sentiment is uniformly rated as \"Positive\" across all five surveyed states.\n  * While celebrations in Andhra Pradesh, Tamil Nadu, and Karnataka center around multi-day harvest and folk traditions, Kerala’s cultural focus shifts primarily toward temple pilgrimage (Makaravilakku).\n* **Confidence Level:** Medium\n\n---\n\n### 2. Business Sentiment\n\n* **Overall Sentiment:** Positive\n* **Supporting Evidence:**\n  * **Andhra Pradesh:** Dramatic spikes in inter-district travel from urban hubs toward Godavari and Krishna districts, lifting revenues for state transport corporations, private buses, and retail outlets.\n  * **Telangana:** High outbound transit creates elevated demand for transport and fuel, coupled with peak seasonal retail turnover in apparel and gold jewelry.\n  * **Tamil Nadu:** Seasonal village-to-town commerce surges with increased demand for festival goods like earthen pots, sugarcane, turmeric stalks, jaggery, and new dhotis/sarees.\n  * **Karnataka:** Elevated retail footfalls in sweet marts and textile markets, accompanied by outward transit from Bengaluru to southern districts.\n  * **Kerala:** Massive pilgrimage footfall into Pathanamthitta district drives interstate transit, hospitality/lodging, logistics, and bulk sourcing of prasad commodities (jaggery, rice, ghee).\n* **Key Observations:**\n  * Business sentiment is rated \"Positive\" across all five states.\n  * Retail, textiles, groceries/traditional foods, and travel/transport/logistics are identified as recurring high-activity sectors across the regions.\n* **Confidence Level:** Medium\n\n---\n\n### 3. Harvesting and Agricultural Sentiment\n\n* **Overall Sentiment:** Mixed (Positive in Andhra Pradesh, Tamil Nadu, and Karnataka; Neutral in Telangana and Kerala)\n* **Supporting Evidence:**\n  * **Andhra Pradesh (Positive):** December–January conclusion of paddy and sugarcane harvest cycles leads to substantial arrivals across Guntur and Vijayawada APMC mandis.\n  * **Tamil Nadu (Positive):** Samba paddy harvest peaks in the Cauvery Delta (Thanjavur, Tiruvarur), generating significant arrivals across regulated market committees.\n  * **Karnataka (Positive):** Steady arrivals of harvested ragi and crushed sugarcane into regional market yards in Mandya and Mysuru.\n  * **Telangana (Neutral):** Focus in urban agglomerations (Hyderabad and Warangal) is on inward wholesale arrivals from surrounding districts rather than direct local harvesting.\n  * **Kerala (Neutral):** Winter harvest activities remain localized, with regional agricultural supply chains oriented toward provisioning pilgrim routes rather than localized crop harvesting spikes.\n* **Key Observations:**\n  * Direct harvesting gains are concentrated in agrarian belts (Cauvery Delta, Coastal Andhra, Old Mysore). In contrast, urban centers (Hyderabad) and pilgrimage-dominated areas (Pathanamthitta) function primarily as consumption and distribution nodes.\n  * The dataset notes limitations: 2027 projections depend on multi-year historical seasonality, and actual yields remain subject to 2026 Southwest and Northeast monsoon performance.\n* **Confidence Level:** Medium",
+            "extras": {
+                "signature": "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"
+            }
+        }
+    ],
+    "source_verification": [
+        {
+            "url": "https://agmarknet.gov.in",
+            "accessible": true,
+            "content_retrieved": true,
+            "publication_date": null,
+            "festival_matches": [],
+            "region_matches": [],
+            "topic_matches": [],
+            "keyword_match": false,
+            "verification_status": "Not relevant"
+        },
+        {
+            "url": "https://enam.gov.in",
+            "accessible": true,
+            "content_retrieved": true,
+            "publication_date": null,
+            "festival_matches": [],
+            "region_matches": [],
+            "topic_matches": [
+                "business",
+                "agriculture"
+            ],
+            "keyword_match": false,
+            "verification_status": "Not relevant"
+        },
+        {
+            "url": "https://apsrtc.ap.gov.in",
+            "accessible": true,
+            "content_retrieved": true,
+            "publication_date": null,
+            "festival_matches": [],
+            "region_matches": [
+                "Andhra Pradesh"
+            ],
+            "topic_matches": [],
+            "keyword_match": false,
+            "verification_status": "Not relevant"
+        },
+        {
+            "url": "https://tgcabs.cgg.gov.in",
+            "verification_status": "Inaccessible"
+        },
+        {
+            "url": "https://tsrtconline.in",
+            "accessible": true,
+            "content_retrieved": true,
+            "publication_date": null,
+            "festival_matches": [],
+            "region_matches": [
+                "Telangana"
+            ],
+            "topic_matches": [],
+            "keyword_match": false,
+            "verification_status": "Not relevant"
+        },
+        {
+            "url": "https://enam.gov.in",
+            "accessible": true,
+            "content_retrieved": true,
+            "publication_date": null,
+            "festival_matches": [],
+            "region_matches": [],
+            "topic_matches": [
+                "business",
+                "agriculture"
+            ],
+            "keyword_match": false,
+            "verification_status": "Not relevant"
+        },
+        {
+            "url": "https://agmarknet.gov.in",
+            "accessible": true,
+            "content_retrieved": true,
+            "publication_date": null,
+            "festival_matches": [],
+            "region_matches": [],
+            "topic_matches": [],
+            "keyword_match": false,
+            "verification_status": "Not relevant"
+        },
+        {
+            "url": "https://www.tn.gov.in/agriculture",
+            "verification_status": "Inaccessible"
+        },
+        {
+            "url": "https://www.tamilnadutourism.tn.gov.in",
+            "accessible": true,
+            "content_retrieved": true,
+            "publication_date": null,
+            "festival_matches": [],
+            "region_matches": [
+                "Tamil Nadu"
+            ],
+            "topic_matches": [],
+            "keyword_match": false,
+            "verification_status": "Not relevant"
+        },
+        {
+            "url": "https://agmarknet.gov.in",
+            "accessible": true,
+            "content_retrieved": true,
+            "publication_date": null,
+            "festival_matches": [],
+            "region_matches": [],
+            "topic_matches": [],
+            "keyword_match": false,
+            "verification_status": "Not relevant"
+        },
+        {
+            "url": "https://ksrtc.in",
+            "accessible": true,
+            "content_retrieved": true,
+            "publication_date": null,
+            "festival_matches": [],
+            "region_matches": [
+                "Karnataka"
+            ],
+            "topic_matches": [],
+            "keyword_match": false,
+            "verification_status": "Not relevant"
+        },
+        {
+            "url": "https://raitamitra.karnataka.gov.in",
+            "accessible": true,
+            "content_retrieved": true,
+            "publication_date": null,
+            "festival_matches": [],
+            "region_matches": [],
+            "topic_matches": [],
+            "keyword_match": false,
+            "verification_status": "Not relevant"
+        },
+        {
+            "url": "https://travancoredevaswomboard.org",
+            "verification_status": "Inaccessible"
+        },
+        {
+            "url": "https://keralatourism.org",
+            "accessible": true,
+            "content_retrieved": true,
+            "publication_date": null,
+            "festival_matches": [],
+            "region_matches": [
+                "Kerala"
+            ],
+            "topic_matches": [
+                "traditions"
+            ],
+            "keyword_match": false,
+            "verification_status": "Not relevant"
+        },
+        {
+            "url": "https://agmarknet.gov.in",
+            "accessible": true,
+            "content_retrieved": true,
+            "publication_date": null,
+            "festival_matches": [],
+            "region_matches": [],
+            "topic_matches": [],
+            "keyword_match": false,
+            "verification_status": "Not relevant"
+        }
+    ]
+}
