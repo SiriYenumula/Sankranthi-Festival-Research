@@ -10,7 +10,7 @@ This project analyzes the cultural, business, and harvesting sentiment surroundi
 - Karnataka
 - Kerala
 
-The project uses LangChain and Google's Gemini API to automate research, analyze sentiment, consolidate findings, and generate a structured JSON report.
+The project uses Python, LangChain, and Google's Gemini API to automate regional research, analyze sentiment, consolidate findings, and generate a structured JSON report.
 
 ## Objectives
 
@@ -28,7 +28,7 @@ The project uses LangChain and Google's Gemini API to automate research, analyze
 - Cultural sentiment analysis.
 - Business and consumer sentiment analysis.
 - Harvesting and agricultural sentiment analysis.
-- Source URL verification.
+- Source URL accessibility and keyword relevance checks.
 - Structured JSON report generation.
 - Modular Python code organization.
 - Environment-variable-based API key management.
@@ -54,10 +54,10 @@ Sankranthi_Festival/
 ├── data/
 │
 ├── outputs/
-│   ├── sankranthi_report.json
-│   └── sankranthi_report_backup.json
+│   └── sankranthi_report.json
 │
 ├── src/
+│   ├── __init__.py
 │   ├── prompts.py
 │   ├── research.py
 │   ├── sentiment.py
@@ -67,10 +67,10 @@ Sankranthi_Festival/
 │
 ├── .env.example
 ├── .gitignore
+├── README.md
 ├── main.py
 ├── update_report.py
-├── requirements.txt
-└── README.md
+└── requirements.txt
 ```
 
 ## Installation and Setup
@@ -78,8 +78,8 @@ Sankranthi_Festival/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd Sankranthi_Festival
+git clone https://github.com/SiriYenumula/Sankranthi-Festival-Research.git
+cd Sankranthi-Festival-Research
 ```
 
 ### 2. Create a virtual environment
@@ -90,13 +90,13 @@ python -m venv .venv
 
 ### 3. Activate the virtual environment
 
-For Windows:
+**For Windows:**
 
 ```bash
 .venv\Scripts\activate
 ```
 
-For Linux:
+**For Linux:**
 
 ```bash
 source .venv/bin/activate
@@ -112,13 +112,13 @@ pip install -r requirements.txt
 
 Create a `.env` file in the project root directory.
 
-Add your own Gemini API key:
+Add your Gemini API key:
 
 ```text
 GOOGLE_API_KEY=your_actual_api_key
 ```
 
-Never upload your actual API key to GitHub.
+Never upload your actual API key to GitHub. The `.env` file is excluded through `.gitignore`.
 
 ## How to Run
 
@@ -128,7 +128,9 @@ Never upload your actual API key to GitHub.
 python main.py
 ```
 
-This executes the research, sentiment analysis, consolidation, and JSON report generation workflow. It requires an available Gemini API quota.
+This executes the research, sentiment analysis, consolidation, and JSON report generation workflow.
+
+**Note:** Running the complete workflow requires an available Gemini API quota.
 
 ### Update the existing report
 
@@ -150,8 +152,10 @@ The JSON report contains:
 
 - Project details
 - Festival information
-- Research findings
-- Sentiment analysis
+- Regional research findings
+- Cultural sentiment analysis
+- Business sentiment analysis
+- Harvesting and agricultural sentiment analysis
 - Source verification results
 
 ## Limitations
@@ -161,7 +165,10 @@ The JSON report contains:
 - Google Trends search interest, where used, does not directly measure purchasing behavior.
 - Agricultural market prices and arrivals do not directly represent farmers' personal sentiment.
 - Actual festival business activity and agricultural outcomes may differ from projections.
+- Source verification results require manual review for reliable article-level evidence.
 
 ## Conclusion
 
-This project demonstrates how Python, LangChain, and Gemini can be integrated to automate regional research, analyze cultural and business sentiment, and generate structured JSON reports for an upcoming festival.
+This project demonstrates how Python, LangChain, and Google's Gemini API can be integrated to automate regional research, analyze cultural and business sentiment, and generate structured JSON reports for an upcoming festival across five South Indian states.
+
+The project combines AI-powered research, sentiment analysis, source checking, and structured data generation in a modular Python application.  

@@ -175,7 +175,7 @@
             "region_matches": [],
             "topic_matches": [],
             "keyword_match": false,
-            "verification_status": "Not relevant"
+            "verification_status": "Insufficient keyword evidence"
         },
         {
             "url": "https://enam.gov.in",
@@ -189,7 +189,7 @@
                 "agriculture"
             ],
             "keyword_match": false,
-            "verification_status": "Not relevant"
+            "verification_status": "Insufficient keyword evidence"
         },
         {
             "url": "https://apsrtc.ap.gov.in",
@@ -202,7 +202,7 @@
             ],
             "topic_matches": [],
             "keyword_match": false,
-            "verification_status": "Not relevant"
+            "verification_status": "Insufficient keyword evidence"
         },
         {
             "url": "https://tgcabs.cgg.gov.in",
@@ -219,7 +219,7 @@
             ],
             "topic_matches": [],
             "keyword_match": false,
-            "verification_status": "Not relevant"
+            "verification_status": "Insufficient keyword evidence"
         },
         {
             "url": "https://enam.gov.in",
@@ -233,7 +233,7 @@
                 "agriculture"
             ],
             "keyword_match": false,
-            "verification_status": "Not relevant"
+            "verification_status": "Insufficient keyword evidence"
         },
         {
             "url": "https://agmarknet.gov.in",
@@ -244,7 +244,7 @@
             "region_matches": [],
             "topic_matches": [],
             "keyword_match": false,
-            "verification_status": "Not relevant"
+            "verification_status": "Insufficient keyword evidence"
         },
         {
             "url": "https://www.tn.gov.in/agriculture",
@@ -261,7 +261,7 @@
             ],
             "topic_matches": [],
             "keyword_match": false,
-            "verification_status": "Not relevant"
+            "verification_status": "Insufficient keyword evidence"
         },
         {
             "url": "https://agmarknet.gov.in",
@@ -272,7 +272,7 @@
             "region_matches": [],
             "topic_matches": [],
             "keyword_match": false,
-            "verification_status": "Not relevant"
+            "verification_status": "Insufficient keyword evidence"
         },
         {
             "url": "https://ksrtc.in",
@@ -285,7 +285,7 @@
             ],
             "topic_matches": [],
             "keyword_match": false,
-            "verification_status": "Not relevant"
+            "verification_status": "Insufficient keyword evidence"
         },
         {
             "url": "https://raitamitra.karnataka.gov.in",
@@ -296,7 +296,7 @@
             "region_matches": [],
             "topic_matches": [],
             "keyword_match": false,
-            "verification_status": "Not relevant"
+            "verification_status": "Insufficient keyword evidence"
         },
         {
             "url": "https://travancoredevaswomboard.org",
@@ -304,18 +304,7 @@
         },
         {
             "url": "https://keralatourism.org",
-            "accessible": true,
-            "content_retrieved": true,
-            "publication_date": null,
-            "festival_matches": [],
-            "region_matches": [
-                "Kerala"
-            ],
-            "topic_matches": [
-                "traditions"
-            ],
-            "keyword_match": false,
-            "verification_status": "Not relevant"
+            "verification_status": "Inaccessible"
         },
         {
             "url": "https://agmarknet.gov.in",
@@ -326,7 +315,7 @@
             "region_matches": [],
             "topic_matches": [],
             "keyword_match": false,
-            "verification_status": "Not relevant"
+            "verification_status": "Insufficient keyword evidence"
         }
     ]
 }

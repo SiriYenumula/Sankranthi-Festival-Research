@@ -163,9 +163,9 @@ def verify_source(url, festival_keywords,
         "topic_matches": relevance_result["topic_matches"],
         "keyword_match": relevance_result["relevant"],
         "verification_status": (
-            "Relevant candidate - needs article-level review"
+            "Potentially relevant - needs manual review"
             if relevance_result["relevant"]
-            else "Not relevant"
+            else "Insufficient keyword evidence"
         )
     }
 
@@ -191,8 +191,7 @@ def check_research_relevance(page_content, festival_keywords,
     ]
 
     relevant = (
-        bool(festival_matches)
-        and bool(region_matches)
+        bool(region_matches)
         and bool(topic_matches)
     )
 
